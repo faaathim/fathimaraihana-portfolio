@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fathima Raihana KN — Junior Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#050d1a; --surface:#0b1a33; --ink:#e8f0ff; --muted:#93a8c9; --line:#1a3157; --accent:#4f9bff; --accent-ink:#050d1a;
+  --display:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --body:'Instrument Sans','Helvetica Neue',Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;padding:1.5rem 0}
+header.top nav a{margin-left:1.5rem;text-decoration:none;color:var(--muted);font-weight:500}
+header.top nav a:hover{color:var(--ink)}
+.mark{font:800 1.1rem var(--display);text-decoration:none}
+
+.hero{padding:4rem 0 4rem}
+.hero{display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.hero h1{font:800 clamp(2.2rem,6vw,4rem)/1 var(--display);letter-spacing:-.03em;margin:0 0 1.25rem}
+.photo{position:relative;width:15rem;height:15rem;border-radius:1.5rem;overflow:hidden;box-shadow:.7rem .7rem 0 var(--line)}
+.photo svg,.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo svg rect{fill:var(--accent)}
+.photo svg text{fill:var(--accent-ink)}
+@media (max-width:44rem){.hero{grid-template-columns:1fr;gap:2rem}.photo{width:11rem;height:11rem;order:-1}}
+.hero p{max-width:34rem;font-size:1.25rem;color:var(--muted);margin:0 0 2rem}
+.hero p b{color:var(--ink);font-weight:600}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.4rem;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .5rem}
+.sub{color:var(--muted);margin:0 0 2rem;max-width:36rem}
+
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.filters button{font:500 .95rem var(--body);padding:.45rem 1rem;border-radius:2rem;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+.log{list-style:none;margin:0;padding:0 0 0 1.75rem;border-left:2px solid var(--line)}
+.log li{position:relative;padding:0 0 2.5rem}
+.log li::before{content:"";position:absolute;left:calc(-1.75rem - 7px);top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.log li[hidden]{display:none}
+.when{color:var(--muted);font-size:.95rem}
+.log h3{font:800 1.5rem/1.2 var(--display);margin:.15rem 0 .4rem}
+.log p{margin:0 0 .75rem;max-width:40rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+.tags span{background:var(--surface);border:1px solid var(--line);border-radius:.3rem;padding:.1rem .55rem}
+.links a{font-weight:600;margin-right:1.25rem;color:var(--accent)}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.cols h3{font:800 1.15rem var(--display);margin:0 0 .5rem}
+.cols p{margin:0;color:var(--muted)}
+
+.contact a.big{font:800 clamp(1.6rem,5vw,3rem)/1.1 var(--display);letter-spacing:-.02em;color:var(--accent);word-break:break-all}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
+@media (max-width:30rem){header.top nav a{margin-left:0;margin-right:1rem;font-size:.95rem}.wrap{padding:0 1.1rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#top">FR</a>
+    <nav aria-label="Primary"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="photo">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100"/><text x="50" y="63" text-anchor="middle" font-size="40" font-weight="800" font-family="Bricolage Grotesque, Arial, sans-serif">FR</text></svg>
+        <img src="profile.png" alt="Portrait of Fathima Raihana KN" width="480" height="480" onerror="this.remove()">
+      </div>
+      <div>
+      <h1>Fathima Raihana KN</h1>
+      <p>I’m a <b>junior full-stack developer</b> from Kozhikode, Kerala. I build web apps with Python, Django and PostgreSQL on the backend and React and Redux on the frontend. Open to junior full-stack, frontend and Python roles.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Projects</h2>
+      <p class="sub">One deployed full-stack store, one in progress, and smaller React builds.</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="fullstack" aria-pressed="false">Full-stack</button>
+        <button type="button" data-f="react" aria-pressed="false">React</button>
+        <button type="button" data-f="clone" aria-pressed="false">Clones</button>
+      </div>
+      <ol class="log">
+        <li data-c="fullstack">
+          <div class="when">Deployed on AWS</div>
+          <h3>Handmade Ceramics</h3>
+          <p>A full-stack store for handmade ceramic products. Users can sign up, browse products, and use a cart, wishlist and orders. I built product and category management and a custom admin dashboard, using the Django ORM for all database work.</p>
+          <div class="tags"><span>Python</span><span>Django</span><span>PostgreSQL</span><span>JavaScript</span><span>AWS</span></div>
+          <p class="links" style="margin-top:.75rem"><a href="https://github.com/faaathim/ceramics">Source</a></p>
+        </li>
+        <li data-c="react">
+          <div class="when">In progress</div>
+          <h3>Crumb Theory</h3>
+          <p>A cookie-focused online store built from reusable React components. React Router handles navigation, and Redux manages app state and the shopping cart.</p>
+          <div class="tags"><span>React</span><span>Redux</span><span>React Router</span></div>
+          <p class="links" style="margin-top:.75rem"><a href="https://github.com/faaathim/crumb-theory">Source</a></p>
+        </li>
+        <li data-c="react">
+          <div class="when">Small project</div>
+          <h3>Notes app</h3>
+          <p>A Google Keep-style notes app. You can create, edit, delete, search and filter notes, add colours and tags, and your notes stay in the browser through local storage.</p>
+          <div class="tags"><span>React</span><span>Hooks</span><span>Tailwind CSS</span><span>Local Storage</span></div>
+        </li>
+        <li data-c="react">
+          <div class="when">Small project</div>
+          <h3>Weather dashboard</h3>
+          <p>A small React project for checking the weather.</p>
+          <div class="tags"><span>React</span></div>
+          <p class="links" style="margin-top:.75rem"><a href="https://github.com/faaathim/weather-dashboard">Source</a></p>
+        </li>
+        <li data-c="clone">
+          <div class="when">Clone</div>
+          <h3>Responsive Paper Grid</h3>
+          <p>A responsive layout clone, built to practise grid and responsive design.</p>
+          <p class="links"><a href="https://github.com/faaathim/Responsive-Paper-Grid">Source</a></p>
+        </li>
+        <li data-c="clone">
+          <div class="when">Clone</div>
+          <h3>Medium clone</h3>
+          <p>A frontend clone of the Medium site, built for practice.</p>
+          <p class="links"><a href="https://github.com/faaathim/Medium">Source</a></p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">I’ve also solved 107 problems on LeetCode (103 Easy, 4 Medium).</p>
+      <div class="cols">
+        <div><h3>Frontend</h3><p>React.js, Redux, React Router, React Hooks, Tailwind CSS, HTML5, CSS3, responsive design.</p></div>
+        <div><h3>Backend and data</h3><p>Python, Django, Django ORM, REST APIs, JSON, PostgreSQL, SQL.</p></div>
+        <div><h3>Tools</h3><p>JavaScript, Git, GitHub, VS Code, AWS, OOP.</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience and training</h2>
+      <p class="sub">Education: Higher Secondary (Plus Two), Bio Science, 2024. Languages: English, Malayalam, Hindi, Arabic, Tamil.</p>
+      <div class="cols">
+        <div><h3>Frontend Development Trainee</h3><p>Bridgeon Solutions, Kozhikode. 2026 to present. HTML, CSS and JavaScript fundamentals, advanced JavaScript, and React and Redux, through practical sprints. Now applying them to a live project.</p></div>
+        <div><h3>Software Development Trainee</h3><p>Brototype. November 2024 to May 2026. Project-based training in Python, Django, PostgreSQL and SQL. Built the Handmade Ceramics project end to end with Git and GitHub.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Let’s work together</h2>
+      <p class="sub">Email is the best way to reach me.</p>
+      <a class="big" href="mailto:faathima2006@gmail.com">faathima2006@gmail.com</a>
+      <p class="links" style="margin-top:1.25rem"><a href="https://github.com/faaathim">GitHub</a><a href="https://linkedin.com/in/fathima-raihana/">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 Fathima Raihana KN</footer>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button'),items=document.querySelectorAll('.log li');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      items.forEach(function(li){
+        var show=f==='all'||li.getAttribute('data-c').split(' ').indexOf(f)>-1;
+        li.hidden=!show;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
